@@ -37,7 +37,9 @@
 		"watch": "tsc -watch -p ./",
 		"download-api": "dts dev",
 		"postdownload-api": "dts main",
-		"postinstall": "npm run download-api"
+		"postinstall": "npm run download-api",
+		"start-mcp-server": "node out/mock-mcp-server.js",
+		"preflight": "node out/preflight.js"
 	},
 	"dependencies": {
 		"@upstash/context7-mcp": "1.0.14"
